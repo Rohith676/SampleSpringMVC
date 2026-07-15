@@ -1,0 +1,18 @@
+package com.aegis.portal.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class HomeController {
+
+    @GetMapping("/")
+    public String home(Model model) {
+
+        model.addAttribute("message",
+                "Spring MVC is running successfully on JDK 17 + Tomcat 9");
+
+        return "home";
+    }
+}
